@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">TropoDownloader</string>
+    <string name="download_channel_id">clipvault_downloads</string>
+    <string name="download_channel_name">Video Downloads</string>
+    <string name="download_channel_desc">Shows live progress for background HD video downloads</string>
+    <string name="cancel_download">Cancel</string>
+    <string name="nav_grab">Grab</string>
+    <string name="nav_vault">Vault</string>
+    <string name="nav_info">Info</string>
+    <string name="paste_url_hint">Paste YouTube or HD video URL…</string>
+    <string name="inspect_video">Preview</string>
+    <string name="paste_from_clipboard">Paste</string>
+    <string name="download_hd">Download to Device</string>
+    <string name="empty_vault_title">Your Vault is Empty</string>
+    <string name="empty_vault_subtitle">Inspect any video link on the Grab tab to preview it in HD and save it to device storage.</string>
+    <string name="business_email">babarbusiness99@gmail.com</string>
+    <string name="designer_producer_name">Babar</string>
+    <!-- Google AdMob official test IDs (replace with production IDs before Play release) -->
+    <string name="admob_app_id">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="admob_rewarded_video_ad_unit_id">ca-app-pub-3940256099942544/5224354917</string>
+</resources>
